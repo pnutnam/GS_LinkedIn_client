@@ -13,5 +13,5 @@ force_scrape_*.py
 test_*.py
 .DS_Store
 !samples/
-!force_scrape_moonwake.py
+!targets.example.txt
 
