@@ -7,8 +7,11 @@ __pycache__/
 *.log
 *.json
 target_*.txt
-targets.txt
+# targets.txt
 debug_*.py
 force_scrape_*.py
 test_*.py
 .DS_Store
+!samples/
+!force_scrape_moonwake.py
+
