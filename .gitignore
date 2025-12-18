@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.cache_html/
+*.log
+*.json
+target_*.txt
+targets.txt
+debug_*.py
+force_scrape_*.py
+test_*.py
+.DS_Store
